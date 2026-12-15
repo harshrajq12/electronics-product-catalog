@@ -1,0 +1,52 @@
+# Submission checklist — PY-EC-005
+
+**Project:** Electronics Product Catalog
+**Student code:** DAS-EC-005
+**Domain:** Python Full Stack Internship
+**Required task/blog link:** https://www.freeinternships.in/blog/
+
+## Final links
+
+| Item | Link / status |
+| --- | --- |
+| Public GitHub repository | Pending publication |
+| Live Railway application | Pending deployment |
+| YouTube demo (3–5 min) | Pending recording/upload |
+| Internship blog post | Pending final post |
+
+## Repository evidence
+
+- [ ] Public repository opens without authentication.
+- [x] Django source, migrations, requirements, `.env.example`, and Dockerfile.
+- [x] MySQL configuration and an isolated local MySQL helper.
+- [x] 56 seeded products and all requested data models.
+- [x] Product CRUD-ready Django admin.
+- [x] Search/filtering, product comparison, specifications, price history, reviews, wishlist, and price alerts.
+- [x] Unit tests for models, pages, comparison, authentication, and API.
+- [ ] `database.sql` regenerated after final verification.
+- [ ] Project report PDF in `docs/submission/`.
+- [ ] Minimum seven labelled screenshots in `docs/submission/screenshots/`.
+- [ ] README updated with public GitHub, Railway, YouTube, and blog-post links.
+
+## Before publishing the blog post
+
+1. Open the public GitHub repository in a private/incognito browser window.
+2. Verify the Railway public URL, `/health/`, catalog, a product page, comparison, API, and responsive view.
+3. Record and upload a 3–5 minute demo. Add `https://www.freeinternships.in/blog/` to its description.
+4. Upload at least seven screenshots to the internship blog post.
+5. Use blog category **Task Submit** and title exactly:
+
+   ```text
+   Electronics Product Catalog - DAS-EC-005
+   ```
+
+6. Include the GitHub, live-site, and YouTube links in the post; then save the blog URL back here and in `README.md`.
+
+## Suggested blog fields
+
+| Field | Value |
+| --- | --- |
+| Category | Task Submit |
+| Internship type | Python Full Stack Internship |
+| Tags | Django, Python, MySQL, Django REST Framework, Electronics Catalog, Product Comparison, Bootstrap, Chart.js, Railway Deployment, Internship Task |
+| Excerpt | Built and deployed a Django and MySQL electronics product catalog with product comparison, technical specifications, price history, price alerts, ratings, reviews, wishlist support, and responsive search/filtering. |

@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% block title %}ElectroHub · Buy smarter electronics{% endblock %}
+{% block content %}
+<section class="hero-section">
+  <div class="container position-relative">
+    <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+    <div class="row align-items-center gy-5 position-relative">
+      <div class="col-lg-7">
+        <div class="hero-kicker"><span></span> Curated technology, clear comparisons</div>
+        <h1>Buy the right tech.<br><em>Not just the newest.</em></h1>
+        <p class="hero-copy">Explore detailed specifications, price histories, and verified customer perspectives across the electronics you care about.</p>
+        <form class="hero-search" method="get" action="{% url 'catalog:product_list' %}">
+          <label class="visually-hidden" for="hero-search">Search products</label>
+          <input id="hero-search" name="q" type="search" placeholder="Search laptops, cameras, headphones...">
+          <button type="submit">Search catalog <span>→</span></button>
+        </form>
+        <div class="hero-proof"><span>56</span> curated products <i></i><span>8</span> expert categories <i></i><span>100%</span> comparison-ready</div>
+      </div>
+      <div class="col-lg-5">
+        <div class="hero-device">
+          <div class="device-header"><span></span><span></span><span></span><b>live price intelligence</b></div>
+          <div class="device-content">
+            <div class="device-label">Trending this week</div>
+            <div class="device-product"><div class="device-icon">▣</div><div><strong>Galaxy S24 Ultra</strong><small>Samsung · 256 GB</small></div><span class="trend-up">↓ 8%</span></div>
+            <div class="mini-chart" aria-label="price history visualization"><span></span><span></span><span></span><span></span><span></span><svg viewBox="0 0 250 80" preserveAspectRatio="none"><path d="M0,16 C30,22 48,12 72,32 S116,55 142,44 S185,16 208,39 S235,50 250,20"/></svg></div>
+            <div class="device-foot"><span>Today’s best</span><strong>₹1,19,999</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="category-section container py-5">
+  <div class="section-heading d-flex justify-content-between align-items-end mb-4"><div><div class="section-kicker">Browse with intent</div><h2>Find your next favorite device</h2></div><a href="{% url 'catalog:product_list' %}" class="text-link">View all products →</a></div>
+  <div class="row row-cols-2 row-cols-md-4 g-3">
+    {% for category in categories %}
+      <div class="col"><a href="{% url 'catalog:category_detail' category.slug %}" class="category-card text-decoration-none"><span class="category-card-icon">{{ category.icon }}</span><span>{{ category.name }}</span><small>{{ category.products.count }} products</small></a></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="container py-5">
+  <div class="section-heading d-flex justify-content-between align-items-end mb-4"><div><div class="section-kicker">Price drops & editor picks</div><h2>Featured technology</h2></div><a href="{% url 'catalog:product_list' %}?sort=featured" class="text-link">See all deals →</a></div>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+    {% for product in featured_products %}<div class="col">{% include 'catalog/_product_card.html' %}</div>{% endfor %}
+  </div>
+</section>
+
+<section class="comparison-banner container my-5">
+  <div><div class="section-kicker text-cyan">No guesswork required</div><h2>Put the details side by side.</h2><p>Compare up to four products, highlight technical differences, and choose with confidence.</p></div>
+  <a class="btn btn-light px-4 py-3 fw-bold" href="{% url 'catalog:compare' %}">Start a comparison <span class="ms-2">→</span></a>
+</section>
+
+<section class="container py-4 pb-5">
+  <div class="section-heading d-flex justify-content-between align-items-end mb-4"><div><div class="section-kicker">Fresh in catalog</div><h2>Recently added</h2></div><a href="{% url 'catalog:product_list' %}?sort=newest" class="text-link">Browse new arrivals →</a></div>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+    {% for product in latest_products %}<div class="col">{% include 'catalog/_product_card.html' %}</div>{% endfor %}
+  </div>
+</section>
+{% endblock %}

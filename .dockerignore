@@ -1,0 +1,14 @@
+.git/
+.env
+.venv/
+.venv-python315-legacy/
+.local-mysql/
+staticfiles/
+media/
+tmp/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+htmlcov/
+coverage.xml

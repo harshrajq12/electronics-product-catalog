@@ -1,0 +1,25 @@
+# Python and Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+.venv-python315-legacy/
+venv/
+.env
+
+# Django build/runtime output
+staticfiles/
+media/
+.local-mysql/
+coverage.xml
+htmlcov/
+.pytest_cache/
+tmp/
+
+# IDE and OS metadata
+.DS_Store
+.idea/
+.vscode/
+
+# Browser/authentication state must never be committed.
+*.auth-state.json
