@@ -10,23 +10,23 @@
 | Item | Link / status |
 | --- | --- |
 | Public GitHub repository | https://github.com/harshrajq12/electronics-product-catalog |
-| Live Railway application | Pending deployment |
+| Live Railway application | https://web-production-007015af.up.railway.app |
 | YouTube demo (3–5 min) | Pending recording/upload |
 | Internship blog post | Pending final post |
 
 ## Repository evidence
 
-- [ ] Public repository opens without authentication.
+- [x] Public repository opens without authentication.
 - [x] Django source, migrations, requirements, `.env.example`, and Dockerfile.
 - [x] MySQL configuration and an isolated local MySQL helper.
 - [x] 56 seeded products and all requested data models.
 - [x] Product CRUD-ready Django admin.
 - [x] Search/filtering, product comparison, specifications, price history, reviews, wishlist, and price alerts.
 - [x] Unit tests for models, pages, comparison, authentication, and API.
-- [ ] `database.sql` regenerated after final verification.
-- [ ] Project report PDF in `docs/submission/`.
-- [ ] Minimum seven labelled screenshots in `docs/submission/screenshots/`.
-- [ ] README updated with public GitHub, Railway, YouTube, and blog-post links.
+- [x] `database.sql` regenerated after final local verification.
+- [x] Project report PDF in `docs/submission/`.
+- [x] Nine labelled screenshots in `docs/submission/screenshots/`.
+- [x] README updated with public GitHub and Railway links; add the YouTube and blog-post links after publishing them.
 
 ## Before publishing the blog post
 

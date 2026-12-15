@@ -3,6 +3,9 @@
 **Video title:** Electronics Product Catalog — DAS-EC-005
 **Required video description link:** https://www.freeinternships.in/blog/
 
+**Live application for the recording:** https://web-production-007015af.up.railway.app
+**Public repository:** https://github.com/harshrajq12/electronics-product-catalog
+
 ## 0:00–0:20 — Introduction
 
 “Hello, this is my Electronics Product Catalog for the Python Full Stack Internship. My task ID is PY-EC-005 and my student code is DAS-EC-005. I built ElectroHub with Django, Django REST Framework, MySQL, Bootstrap, and Chart.js.”
@@ -53,7 +56,7 @@ Open the GitHub repository and show:
 
 ## 3:40–4:10 — Deployment and closing
 
-- Open the Railway URL and `/health/`.
+- Open https://web-production-007015af.up.railway.app and https://web-production-007015af.up.railway.app/health/.
 - Mention that Railway MySQL, migrations, static assets, and Gunicorn are configured.
 - Close by showing GitHub, live site, and internship blog post links.
 

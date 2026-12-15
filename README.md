@@ -8,7 +8,7 @@ ElectroHub is a responsive, database-driven electronics catalog built with Djang
 
 | Resource | Link |
 | --- | --- |
-| Live application | To be added after Railway deployment |
+| Live application | [web-production-007015af.up.railway.app](https://web-production-007015af.up.railway.app) |
 | GitHub repository | [harshrajq12/electronics-product-catalog](https://github.com/harshrajq12/electronics-product-catalog) |
 | YouTube demonstration | To be added after recording |
 | Internship task/submission portal | [freeinternships.in/blog](https://www.freeinternships.in/blog/) |
@@ -134,6 +134,8 @@ After migrations and seed data are present, refresh the required SQL dump with:
 This writes `database.sql` using `mysqldump` and includes both the schema and demo catalog data.
 
 ## Deployment
+
+The project is live at [web-production-007015af.up.railway.app](https://web-production-007015af.up.railway.app). Its JSON health check is available at [/health/](https://web-production-007015af.up.railway.app/health/).
 
 The project contains a production `Dockerfile` and `scripts/start-production.sh` for Railway. See [docs/railway-deployment.md](docs/railway-deployment.md) for the exact MySQL service, variable, build, domain, and verification steps.
 

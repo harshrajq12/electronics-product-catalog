@@ -255,8 +255,8 @@ def main() -> None:
         [
             [paragraph("<b>Database</b><br/><font color='#1E8D71'>Verified</font>", body), paragraph("MySQL migrations applied; 56 products, 8 categories, 10 brands, and price-history records seeded.", small)],
             [paragraph("<b>Application</b><br/><font color='#1E8D71'>Verified</font>", body), paragraph("Catalog, filters, responsive view, product detail, comparison, reviews, wishlist, alerts, admin, and API smoke-tested.", small)],
-            [paragraph("<b>Quality</b><br/><font color='#1E8D71'>10 tests passing</font>", body), paragraph("Model, view, authentication, comparison, and REST endpoint coverage executed with Django's test runner.", small)],
-            [paragraph("<b>Deployment</b><br/><font color='#7157F6'>Ready</font>", body), paragraph("Docker, Gunicorn, WhiteNoise, Railway MySQL settings, health endpoint, and static-file configuration included.", small)],
+            [paragraph("<b>Quality</b><br/><font color='#1E8D71'>11 tests passing</font>", body), paragraph("Model, view, authentication, comparison, and REST endpoint coverage executed with Django's test runner.", small)],
+            [paragraph("<b>Deployment</b><br/><font color='#1E8D71'>Live</font>", body), paragraph("Published on Railway with Docker, Gunicorn, WhiteNoise, Railway MySQL, a health endpoint, and static-file handling.", small)],
         ],
         colWidths=[43 * mm, 131 * mm],
     )
@@ -277,7 +277,8 @@ def main() -> None:
         paragraph(
             "Automated Django tests verify product pricing/history, rating updates, uniqueness constraints, filtering, comparison, "
             "authentication, signed-in workflows, and the REST API. The local setup uses an isolated MySQL 8.4 instance. For production, "
-            "Docker builds static assets and starts Django through Gunicorn on Railway with a Railway MySQL service. The work strengthened "
+            "Docker builds static assets and starts Django through Gunicorn on Railway with a Railway MySQL service. The live application is published at "
+            "<font color='#7157F6'>web-production-007015af.up.railway.app</font>. The work strengthened "
             "practical understanding of Django models, ORM relationships, migrations, MySQL, authentication, signals, responsive design, "
             "REST APIs, testing, Git/GitHub workflows, and cloud deployment.",
             body,

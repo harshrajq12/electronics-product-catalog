@@ -2,6 +2,12 @@
 
 This repository deploys with the included `Dockerfile`, Gunicorn, WhiteNoise, and a private Railway MySQL service. The Dockerfile is used instead of legacy Railway configuration files.
 
+## Current deployment
+
+- Live application: https://web-production-007015af.up.railway.app
+- Health endpoint: https://web-production-007015af.up.railway.app/health/
+- Database: a private Railway MySQL service, referenced only inside the Railway project
+
 ## 1. Create the Railway project
 
 1. Sign in to Railway and choose **New Project → Deploy from GitHub repo**.
@@ -15,13 +21,11 @@ In the Django application service’s Variables tab, add:
 
 ```text
 MYSQL_URL=${{MySQL.MYSQL_URL}}
-SECRET_KEY=<a unique long production value>
-DEBUG=False
-ALLOWED_HOSTS=${{RAILWAY_PUBLIC_DOMAIN}}
-CSRF_TRUSTED_ORIGINS=https://${{RAILWAY_PUBLIC_DOMAIN}}
+DJANGO_SECRET_KEY=<a unique long production value generated in Railway>
+DJANGO_DEBUG=False
 ```
 
-`MYSQL_URL` is recognized automatically by `config/settings.py`. The settings file also supports `DATABASE_URL` if another MySQL provider is used.
+`MYSQL_URL` is recognized automatically by `config/settings.py`. The settings file also supports `DATABASE_URL` if another MySQL provider is used. Railway supplies `RAILWAY_PUBLIC_DOMAIN` after a domain is generated; the settings file adds it to `ALLOWED_HOSTS` and `CSRF_TRUSTED_ORIGINS` automatically.
 
 ## 3. Deploy and initialize data
 
@@ -37,7 +41,7 @@ The normal startup script remains safe and idempotent if the pre-deploy command 
 
 ## 4. Create a public domain
 
-In **Settings → Networking**, generate a Railway domain. Copy it into the `ALLOWED_HOSTS` and `CSRF_TRUSTED_ORIGINS` variables above, then redeploy if Railway did not resolve the references automatically.
+In **Settings → Networking**, generate a Railway domain. The app reads Railway's generated `RAILWAY_PUBLIC_DOMAIN`, so no domain or CSRF value is committed to the repository.
 
 ## 5. Verify the live application
 
