@@ -42,6 +42,8 @@
 
 6. Include the GitHub, live-site, and YouTube links in the post; then save the blog URL back here and in `README.md`.
 
+The prepared text, form values, and screenshot names are in [docs/blog-post-draft.md](docs/blog-post-draft.md).
+
 ## Suggested blog fields
 
 | Field | Value |

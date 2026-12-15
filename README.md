@@ -143,6 +143,7 @@ The project contains a production `Dockerfile` and `scripts/start-production.sh`
 
 - [Project report source](docs/project-report.md) and `docs/submission/Electronics_Product_Catalog_Project_Report.pdf`
 - [Demo video script](docs/demo-script.md)
+- [Blog-post draft](docs/blog-post-draft.md)
 - [Screenshot plan](docs/screenshot-plan.md)
 - [Submission checklist](SUBMISSION.md)
 - `docs/submission/screenshots/` — at least seven labelled desktop/mobile screenshots
