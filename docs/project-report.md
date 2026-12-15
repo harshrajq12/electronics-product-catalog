@@ -35,7 +35,7 @@ This project strengthened practical understanding of Django models and migration
 
 ## Project Links
 
-- GitHub repository: pending publication
+- GitHub repository: https://github.com/harshrajq12/electronics-product-catalog
 - Live Railway site: pending deployment
 - YouTube demo: pending recording
 - Internship submission portal: https://www.freeinternships.in/blog/

@@ -9,7 +9,7 @@
 
 | Item | Link / status |
 | --- | --- |
-| Public GitHub repository | Pending publication |
+| Public GitHub repository | https://github.com/harshrajq12/electronics-product-catalog |
 | Live Railway application | Pending deployment |
 | YouTube demo (3–5 min) | Pending recording/upload |
 | Internship blog post | Pending final post |

@@ -9,7 +9,7 @@ ElectroHub is a responsive, database-driven electronics catalog built with Djang
 | Resource | Link |
 | --- | --- |
 | Live application | To be added after Railway deployment |
-| GitHub repository | To be added after the repository is published |
+| GitHub repository | [harshrajq12/electronics-product-catalog](https://github.com/harshrajq12/electronics-product-catalog) |
 | YouTube demonstration | To be added after recording |
 | Internship task/submission portal | [freeinternships.in/blog](https://www.freeinternships.in/blog/) |
 
